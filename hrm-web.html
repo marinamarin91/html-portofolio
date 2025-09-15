@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Submitting POST Request...</title>
+    <style>
+        body { font-family: sans-serif; background-color: #f4f4f4; text-align: center; padding-top: 50px; }
+        .container { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); display: inline-block; }
+        h1 { color: #333; }
+        p { color: #666; }
+    </style>
+</head>
+<body>
+ 
+
+    <form name="autoPostForm" action="https://customer1.enterprise-test.visma.no/hrm/wizard" method="POST">
+        <!-- Example Data Fields -->
+        UserId: <input type="text" name="userId" value="64292">
+        UnitId: <input type="text" name="unitId" value="313">
+		CandidateId: <input type="text" name="id" value="313">
+		CompanyId: <input type="text" name="companyId" value="1">
+        <input type="submit" name="action" value="Submit">
+    </form>
+
+</body>
+</html>
